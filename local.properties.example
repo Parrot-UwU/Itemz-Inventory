@@ -1,0 +1,4 @@
+# Copy to local.properties (git-ignored) and fill in.
+sdk.dir=C\:\\Users\\YOU\\AppData\\Local\\Android\\Sdk
+# Courier tracking API key from https://trackcourier.io (optional; tracking is disabled without it)
+TRACKING_API_KEY=

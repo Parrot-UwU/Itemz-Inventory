@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Package box base -->
+    <path
+        android:fillColor="#EED9C4"
+        android:pathData="M34,42 L54,34 L74,42 L74,66 L54,74 L34,66 Z" />
+
+    <!-- Top fold lines -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M34,42 L54,50 L74,42" />
+
+    <!-- Center vertical line -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M54,50 L54,74" />
+
+    <!-- Packing tape detail -->
+    <path
+        android:fillColor="#D7C1AC"
+        android:pathData="M50,42 L58,42 L58,58 L50,58 Z" />
+</vector>

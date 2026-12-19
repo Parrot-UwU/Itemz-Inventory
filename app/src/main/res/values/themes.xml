@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.Itemz" parent="Theme.MaterialComponents.Light" />
+</resources>
